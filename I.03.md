@@ -1,6 +1,6 @@
 # итоговый код за три урока
 
-TBD
+Смотрите [здесь](https://github.com/banandroids/b19-text-game/blob/master/src/Main.kt).
 
 # Конспект:
 
