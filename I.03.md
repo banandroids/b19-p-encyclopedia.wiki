@@ -1,6 +1,6 @@
 # итоговый код за три урока
 
-Смотрите [здесь](https://github.com/banandroids/b19-text-game/blob/96887f34332ea5c6ca86401eccc7531b9141fa23/src/Main.kt).
+Смотрите [здесь](https://github.com/banandroids/b19-text-game/blob/233f92c899fcd47985487f6b01e5c213aaddab11/src/Main.kt).
 
 # конспект:
 
