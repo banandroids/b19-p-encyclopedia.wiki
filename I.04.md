@@ -1,3 +1,7 @@
+# итоговый код за четыре урока
+
+Смотрите [здесь](https://github.com/banandroids/b19-text-game/blob/master/src/Main.kt).
+
 # конспект
 
 ## числовые диапазоны
