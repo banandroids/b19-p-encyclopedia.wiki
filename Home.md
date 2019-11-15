@@ -1,1 +1,1 @@
-Welcome to the b-p-encyclopedia wiki!
+Конспекты [здесь](https://github.com/banandroids/b19-A-encyclopedia/wiki).
